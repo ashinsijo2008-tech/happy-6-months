@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 6 Months, Alana ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffb6c1,#ffd6e7,#fff0f5);
+    font-family:'Segoe UI',sans-serif;
+}
+
+.card{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:40px;
+    max-width:700px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 25px rgba(255,255,255,0.3);
+    z-index:10;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:1.2rem;
+    line-height:1.7;
+}
+
+.heart{
+    color:#ff2d55;
+    position:absolute;
+    bottom:-50px;
+    animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+.tulip{
+    position:absolute;
+    font-size:2rem;
+    animation:floatUp linear infinite;
+}
+
+.love{
+    margin-top:20px;
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+.signature{
+    margin-top:25px;
+    font-style:italic;
+    font-size:1.1rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🌷 Happy 6 Months, Alana Kochu ❤️</h1>
+
+    <p>
+        Six months ago, my favourite chapter began.
+        <br><br>
+        Thank you for every smile, every laugh, every late-night conversation,
+        and every beautiful memory we've made together.
+        <br><br>
+        You make ordinary days feel special and special days unforgettable.
+    </p>
+
+    <div class="love">
+        I love you more every single day ❤️
+    </div>
+
+    <div class="signature">
+        Forever yours,<br>
+        Ashin ❤️
+    </div>
+</div>
+
+<script>
+
+// Floating Hearts
+function createHeart(){
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerHTML = '❤️';
+
+    heart.style.left = Math.random()*100 + 'vw';
+    heart.style.fontSize = (Math.random()*25 + 15) + 'px';
+    heart.style.animationDuration = (Math.random()*5 + 5) + 's';
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+setInterval(createHeart,300);
+
+// Floating Tulips
+function createTulip(){
+    const tulip = document.createElement('div');
+    tulip.classList.add('tulip');
+    tulip.innerHTML = '🌷';
+
+    tulip.style.left = Math.random()*100 + 'vw';
+    tulip.style.animationDuration = (Math.random()*7 + 8) + 's';
+
+    document.body.appendChild(tulip);
+
+    setTimeout(()=>{
+        tulip.remove();
+    },15000);
+}
+
+setInterval(createTulip,1200);
+
+</script>
+
+</body>
+</html>
